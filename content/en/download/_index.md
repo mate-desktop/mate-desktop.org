@@ -35,4 +35,4 @@ Download MATE Desktop source tarballs from GitHub releases.
 | 1.8 | March 2014 |
 | 1.6 | April 2013 |
 
-Browse all repositories on the [About](/about) page.
+Browse all repositories: [github.com/mate-desktop](https://github.com/mate-desktop)

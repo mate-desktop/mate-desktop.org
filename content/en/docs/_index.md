@@ -15,4 +15,4 @@ Welcome to the MATE Desktop documentation. Whether you are a first-time user, an
 
 ## Contributing
 
-MATE is free software. Every improvement — code, artwork, or translation — is welcome. Find the source code on the [About](/about) page and join the conversation on the [Community](/community) page.
+MATE is free software. Every improvement — code, artwork, or translation — is welcome. Find the source code at [github.com/mate-desktop](https://github.com/mate-desktop) and join the conversation on the [Community](/community) page.
